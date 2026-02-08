@@ -1,0 +1,8 @@
+version: '3'
+
+services:
+  musiccard:
+    image: wbsu2003/musiccard
+    container_name: musiccard
+    ports:
+      - 8940:3000

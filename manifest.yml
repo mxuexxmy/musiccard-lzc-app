@@ -1,0 +1,19 @@
+lzc-sdk-version: "0.1"
+name: MusicCard
+package: xyz.mxue.musiccard
+version: 0.0.1
+description: 音乐海报生成器
+homepage: ""
+author: aidaox
+application:
+  subdomain: musiccard
+  background_task: false
+  multi_instance: true
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://musiccard.xyz.mxue.musiccard.lzcapp:3000/
+services:
+  musiccard:
+    image: registry.lazycat.cloud/mxuexxmy/wbsu2003/musiccard:372831631af174a0

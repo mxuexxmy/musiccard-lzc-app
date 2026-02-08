@@ -1,0 +1,30 @@
+{
+  "name": "MusicCard",
+  "package": "xyz.mxue.musiccard",
+  "description": "音乐海报生成器",
+  "homepage": "",
+  "author": "aidaox",
+  "app_features": [
+    "multi_instance"
+  ],
+  "subdomain": "musiccard",
+  "version": "0.0.1",
+  "iconPath": "lzc-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "musiccard_8940_3000": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_wbsu2003_musiccard": {
+    "originalImage": "wbsu2003/musiccard",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/wbsu2003/musiccard:372831631af174a0",
+    "timestamp": "2025-02-09T15:03:54.153Z"
+  }
+}
